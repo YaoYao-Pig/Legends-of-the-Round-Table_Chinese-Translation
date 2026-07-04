@@ -11,4 +11,24 @@ Melee,近战,技能
 Troubadour Mode Bonus,游吟诗人模式加成,战斗修正
 Fatigue malus,疲劳减值,状态修正
 Wounds malus,伤势减值,状态修正
-
+Narrator,旁白,剧情叙述者
+Glory Point,荣耀点,冒险奖励
+Vocation Point,职业点,角色成长点数
+Modifier,修正,属性或战斗修正
+Modifiers,修正,属性或战斗修正
+Attack,攻击,战斗属性
+Defence,防御,英式拼写
+Defense,防御,美式拼写
+Damage,伤害,武器伤害
+Slash,斩击,攻击方式
+Thrust,刺击,攻击方式
+Slash or Thrust,斩击或刺击,攻击方式
+On foot,步行时,非骑乘状态
+Mounted,骑乘时,骑乘状态
+High King,至高王,Arthurian title
+Uther Pendragon,乌瑟.潘德拉贡,人物名
+Igraine,伊格莱恩,人物名
+Ector,埃克托,人物名
+Kay,凯,人物名
+Merlin,梅林,人物名
+Saxons,撒克逊人,阵营/民族

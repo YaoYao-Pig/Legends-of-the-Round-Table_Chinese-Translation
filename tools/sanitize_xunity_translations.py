@@ -51,6 +51,7 @@ PUNCTUATION_MAP = str.maketrans(
 )
 
 CJK_TAG_RE = re.compile(r"<([^<>]*[\u3400-\u9fff][^<>]*)>")
+TEXT_TAG_RE = re.compile(r"#text\.[A-Za-z0-9_.]+")
 DROP_CAP_RE = re.compile(
     r"^\s*<size\\?=\d+(?:\.\d+)?%><sprite name\\?=[^>]+></size>\s*$",
     re.IGNORECASE,
@@ -97,6 +98,15 @@ TERM_FIXES = {
     "防御武器malus": "防御武器减值",
     "防御武器缺点": "防御武器减值",
     "总奖励或恶意": "总加成或减值",
+    "阅读器": "旁白",
+    "大小或推力": "斩击或刺击",
+    "尺寸或推力": "斩击或刺击",
+    "切割或推力": "斩击或刺击",
+    "切割或刺击": "斩击或刺击",
+    "大小攻击": "斩击攻击",
+    "尺寸攻击": "斩击攻击",
+    "已安装": "骑乘时",
+    "安装后": "骑乘时",
 }
 SPRITE_TAG_RE = re.compile(
     r"<\s*(?:精灵名称|精靈名稱|精灵名|精靈名|sprite名称|sprite名稱)\s*\\?=\s*([^<>]+?)\s*>",
@@ -120,6 +130,13 @@ def sanitize_translation(source: str, value: str) -> str:
         return source
 
     value = value.translate(PUNCTUATION_MAP)
+
+    source_text_tags = TEXT_TAG_RE.findall(source)
+    value_text_tags = TEXT_TAG_RE.findall(value)
+    if source_text_tags and len(source_text_tags) == len(value_text_tags):
+        replacements = iter(source_text_tags)
+        value = TEXT_TAG_RE.sub(lambda _match: next(replacements), value)
+
     for bad, good in ORK_TAG_FIXES.items():
         value = value.replace(bad, good)
     for bad, good in TERM_FIXES.items():
@@ -171,8 +188,7 @@ def main() -> None:
     parser.add_argument(
         "--text-dir",
         type=Path,
-        default=Path(__file__).resolve().parents[1]
-        / "package_overlay"
+        default=Path(__file__).resolve().parents[2]
         / "BepInEx"
         / "Translation"
         / "zh-CN"

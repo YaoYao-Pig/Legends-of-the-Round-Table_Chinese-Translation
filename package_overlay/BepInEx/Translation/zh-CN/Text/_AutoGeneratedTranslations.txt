@@ -83,7 +83,7 @@ has the potential to reward up =最多可获得
 this adventure. Each adventure =荣耀点.每次冒险
 Glory points accumulated in =本次冒险累计
 Adventure glory points=冒险荣耀点数
-<line-height\=100%>rrator</font></size></color>\nAll eyes were on King Lot, he seized the sword in stone, \nBut it refused to give, he will not have the throne.\nFor it is worthiness, not strength that must be shown!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Elias, the herald</font></size></color>\nOur knights respectfully salute the man dressed in Uther Pendragon’s colors. “Greetings, sires, and welcome to London!” he exclaims. “I am Elias, herald of this city!”\n\n=<line-height\=100%>阅读器</font></size></color>\n所有人的目光都集中在罗得王身上,他夺取了石中剑,但剑却不肯交出,他将得不到王位.\n因为必须表现的是价值,而不是力量!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">埃利亚斯,先驱者</font></size></color>\n我们的骑士们恭敬地向身穿乌瑟尔.潘德拉贡颜色服装的男子致敬.\n"您好,先生们,欢迎来到伦敦!"\n他惊呼道.\n"我是埃利亚斯,这座城市的使者!"\n\n
+<line-height\=100%>rrator</font></size></color>\nAll eyes were on King Lot, he seized the sword in stone, \nBut it refused to give, he will not have the throne.\nFor it is worthiness, not strength that must be shown!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Elias, the herald</font></size></color>\nOur knights respectfully salute the man dressed in Uther Pendragon’s colors. “Greetings, sires, and welcome to London!” he exclaims. “I am Elias, herald of this city!”\n\n=<line-height\=100%>旁白</font></size></color>\n所有人的目光都集中在罗得王身上,他夺取了石中剑,但剑却不肯交出,他将得不到王位.\n因为必须表现的是价值,而不是力量!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">埃利亚斯,先驱者</font></size></color>\n我们的骑士们恭敬地向身穿乌瑟尔.潘德拉贡颜色服装的男子致敬.\n"您好,先生们,欢迎来到伦敦!"\n他惊呼道.\n"我是埃利亚斯,这座城市的使者!"\n\n
 Assesses the rapidity and efficiency of the character's gestures. Allows the character to dodge and handle weapons in combat.=评估角色手势的速度和效率. 允许角色在战斗中躲避和操作武器.
 <color\=#DEDE91>C</color>ontinue=<color\=#DEDE91>继续</color>
 <color\=#DEDE91>R</color>estart battle</size></color>=<color\=#DEDE91>重新开始战斗</color>
@@ -151,7 +151,7 @@ belt=腰带
 Equip shield from shield =从盾牌装备盾牌 
 your shield belt.=你的盾带.
 A shield must be equiped on =必须装备盾牌 
-Malus if mounted has to be =减值(如果已安装)必须是 
+Malus if mounted has to be =减值(如果骑乘时)必须是 
 Fatigue or Fatigue (Steed) =疲劳还是疲劳(骏马) 
 have no major wounds.=没有重大伤口.
 On horse, your mount needs to =在马背上,你的坐骑需要 
@@ -193,7 +193,7 @@ of combat.\r=的战斗.\r
 -6 Destabilised    \n=-6 不稳定    \n
 -11=-11
 distance covered in one round =一回合所经过的距离 
-Mounted, running costs 2 =安装后,运行成本 2 
+Mounted, running costs 2 =骑乘时,运行成本 2 
 run with a horse.=与马一起奔跑.
 Fatigue Cost:=疲劳成本:
 On foot, running costs 6 =步行,跑步花费6 
@@ -274,3 +274,123 @@ pack.\r=盒.\r
 Knights in the group + =团体中的骑士+ 
 0-3 \= 1/5, Poor, 0 Grail cards=0-3 \= 1/5,差,0 张圣杯卡
 When he hears this, Kay sneers. He does not need a lady to be brave! Ulfius starts laughing. Ector rolls his eyes, and then thanks his friend.=凯听到这话,冷笑一声. 他不需要女人来勇敢! 乌尔菲乌斯开始大笑. 艾克特翻了个白眼,然后感谢了他的朋友.
+<line-height\=100%>5><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\nUlfius is delighted. “What a long time it has been, good old Ector! Let’s have a friendly duel on foot, just you and me, to see which of us has the oldest bones!”\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius<sprite name\=Log_Key></font></size></color>\nHe shows his former companion the blunt weapons they’d be using. “But only to the first touché,” he adds.\n\n=<line-height\=100%>5><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n乌尔菲乌斯很高兴.\n"好久不见,老艾克托!让我们徒步来一场友好的决斗,就你和我,看看谁的骨头最古老!"\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士<sprite name\=Log_Key></font></size></color>\n他向他的前同伴展示了他们将使用的钝器.\n"但仅限于第一次接触,"他补充道.\n\n
+-4=-4
+<color\=#C59940>Difficulty:</color> 19 =<color\=#C59940>难度:</color> 19 
+27=27
+12=12
+30=30
+24=24
+21=21
+19=19
+?=?
+Sir Ector initiates an attack challenge=艾克托爵士发起攻击挑战
+ against Sir Ulfius= 反对乌尔菲乌斯爵士
+-3 Shield defense  advantage  (opponent) \n=-3 盾牌防御优势(对手) \n
++3 Troubadour Mode Bonus    \n=+3 游吟诗人模式奖励    \n
++6 Fatigue Points=+6 疲劳点
+ Sir Ulfius's armour Small-Diameter Butted Mail Hauberk became useless!= 乌尔菲乌斯爵士的铠甲小径锁甲锁甲变得毫无用处!
+Card Value x 1.5=卡值 x 1.5
+A thrust-capable weapon must =具有推力能力的武器必须 
+-1 Fatigue    \n-3 Shield defense  advantage  (opponent) \n=-1 疲劳 -3 盾牌防御优势(对手) \n
++6 Destabilised    (opponent) \n+1 Fatigue    (opponent) \n+3 Troubadour Mode Bonus    \n=+6 不稳定(对手)+1 疲劳(对手)+3 游吟诗人模式奖励    \n
+28=28
+-4 Cowardice Points=-4 怯懦点
+-4 Torso=-4 躯干
++4 Cowardice Points=+4 怯懦点
+Remaining cards: 48\nRemaining Grail: 8=剩余卡牌:48 剩余圣杯:8
++1 Largesse (Autumn)=+1 慷慨(秋季)
+The two knights fight admirably, landing blows with enough agility and grace to inspire Arthur and Kay. Finally, Sir Ector gets a hit on Sir Ulfius.=两位骑士的战斗令人钦佩,他们的打击足够敏捷和优雅,激励了亚瑟和凯. 最后,艾克特爵士对乌尔菲乌斯爵士进行了打击.
+<line-height\=100%>5><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\nUlfius is delighted. “What a long time it has been, good old Ector! Let’s have a friendly duel on foot, just you and me, to see which of us has the oldest bones!”\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius<sprite name\=Log_Key></font></size></color>\nHe shows his former companion the blunt weapons they’d be using. “But only to the first touché,” he adds.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Knights Group</font></size></color>\nAccept the duel.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\nEctor and Ulfius prepare for the battle, both quite excited to fight each other once again!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\nThe two knights fight admirably, landing blows with enough agility and grace to inspire Arthur and Kay. Finally, Sir Ector gets a hit on Sir Ulfius.\n\n=<line-height\=100%>5><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n乌尔菲乌斯很高兴.\n"好久不见,老艾克托!让我们徒步来一场友好的决斗,就你和我,看看谁的骨头最古老!"\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士<sprite name\=Log_Key></font></size></color>\n他向他的前同伴展示了他们将使用的钝器.\n"但仅限于第一次接触,"他补充道.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">骑士团</font></size></color>\n接受决斗.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n艾克托和乌尔菲斯做好了战斗准备,两人都非常兴奋能够再次交锋!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n两位骑士的战斗令人钦佩,他们的打击足够敏捷和优雅,激励了亚瑟和凯.\n最后,艾克特爵士对乌尔菲乌斯爵士进行了打击.\n\n
++1 Love (Spring)=+1 爱(春天)
++1 Loyalty (Winter)=+1 忠诚度(冬季)
+Measures the character's endurance and resistance. Influences its resistance to injury and fatigue.\n<color\=#DB1C25><b>-2 Aging: Stamina</b></color>=衡量角色的耐力和抵抗力.影响其对伤害和疲劳的抵抗力.\n<color\=#DB1C25><b>-2 老化:耐力</b></color>
+Represents the acuity of the character's perception, but also liveliness of their mind in general, ability to "make sense."\n<color\=#DB1C25><b>-1 Aging: Sense</b></color>=代表人物感知的敏锐度,也代表他们头脑的活跃度,以及"有意义"的能力.\n<color\=#DB1C25><b>-1 老化:感觉</b></color>
+Measures the character's brute strength. Influences the damage caused by close combat weapons.\n<color\=#DB1C25><b>-1 Aging: Strength</b></color>=衡量角色的蛮力.影响近战武器造成的伤害.\n<color\=#DB1C25><b>-1 老化:强度</b></color>
+“What a battle! What a fight!” exclaims Ulfius. “Despite our age, we have not lost our touch!” And Ector can only agree.="真是一场战斗!真是一场战斗!" 乌尔菲乌斯惊呼道. "虽然我们已经老了,但我们的感情并没有消失!" 艾克特也只能同意.
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\n“What a battle! What a fight!” exclaims Ulfius. “Despite our age, we have not lost our touch!” And Ector can only agree.\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n"真是一场战斗!真是一场战斗!"\n乌尔菲乌斯惊呼道.\n"虽然我们已经老了,但我们的感情并没有消失!"\n艾克特也只能同意.\n\n
+Kay and Ector could persuade the herald to give them a flattering introduction before their battle in the lists. This would make quite an effect and give them a certain advantage.=凯和埃克托可以说服先驱者在名单上的战斗之前给他们一个奉承的介绍. 这会产生相当大的效果,给他们带来一定的优势.
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\n“What a battle! What a fight!” exclaims Ulfius. “Despite our age, we have not lost our touch!” And Ector can only agree.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Knights Group</font></size></color>\nAsk Ulfius if he has any tips to help us look good at the tournament.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius<sprite name\=Log_Key></font></size></color>\nKay and Ector could persuade the herald to give them a flattering introduction before their battle in the lists. This would make quite an effect and give them a certain advantage.\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n"真是一场战斗!真是一场战斗!"\n乌尔菲乌斯惊呼道.\n"虽然我们已经老了,但我们的感情并没有消失!"\n艾克特也只能同意.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">骑士团</font></size></color>\n询问乌尔菲斯是否有任何建议可以帮助我们在比赛中表现出色.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士<sprite name\=Log_Key></font></size></color>\n凯和埃克托可以说服先驱者在名单上的战斗之前给他们一个奉承的介绍.\n这会产生相当大的效果,给他们带来一定的优势.\n\n
+“On the other hand,” adds old Ulfius with a laugh, “it would be wise to have a few pennies in your pocket, to be more persuasive.”="另一方面,"老乌尔菲斯笑着补充道,"口袋里放几分钱是明智之举,这样更有说服力."
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\n“What a battle! What a fight!” exclaims Ulfius. “Despite our age, we have not lost our touch!” And Ector can only agree.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Knights Group</font></size></color>\nAsk Ulfius if he has any tips to help us look good at the tournament.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius<sprite name\=Log_Key></font></size></color>\nKay and Ector could persuade the herald to give them a flattering introduction before their battle in the lists. This would make quite an effect and give them a certain advantage.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius<sprite name\=Log_Key></font></size></color>\n“On the other hand,” adds old Ulfius with a laugh, “it would be wise to have a few pennies in your pocket, to be more persuasive.”\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n"真是一场战斗!真是一场战斗!"\n乌尔菲乌斯惊呼道.\n"虽然我们已经老了,但我们的感情并没有消失!"\n艾克特也只能同意.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">骑士团</font></size></color>\n询问乌尔菲斯是否有任何建议可以帮助我们在比赛中表现出色.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士<sprite name\=Log_Key></font></size></color>\n凯和埃克托可以说服先驱者在名单上的战斗之前给他们一个奉承的介绍.\n这会产生相当大的效果,给他们带来一定的优势.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士<sprite name\=Log_Key></font></size></color>\n"另一方面,"老乌尔菲斯笑着补充道,"口袋里放几分钱是明智之举,这样更有说服力."\n\n
+Ulfius does not much care for King Lot. He thinks Lot will be quick to sow discord if someone other than he pulls the sword from the stone and becomes High King of Britain.=乌尔菲乌斯不太关心罗特王. 他认为,如果罗得以外的人拔出石头上的剑并成为不列颠的至高国王,他很快就会挑拨离间.
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\nUlfius does not much care for King Lot. He thinks Lot will be quick to sow discord if someone other than he pulls the sword from the stone and becomes High King of Britain.\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n乌尔菲乌斯不太关心罗特王.\n他认为,如果罗得以外的人拔出石头上的剑并成为不列颠的至高国王,他很快就会挑拨离间.\n\n
+Indeed, it is a great tournament, bustling with activity! Knights from all over the kingdom have come here to face off and take their chances at winning!=确实,这是一场精彩的比赛,活动精彩纷呈! 来自全国各地的骑士齐聚于此,一较高下!
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\nUlfius does not much care for King Lot. He thinks Lot will be quick to sow discord if someone other than he pulls the sword from the stone and becomes High King of Britain.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Knights Group</font></size></color>\nAsk what he thinks of the tournament.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\nIndeed, it is a great tournament, bustling with activity! Knights from all over the kingdom have come here to face off and take their chances at winning!\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n乌尔菲乌斯不太关心罗特王.\n他认为,如果罗得以外的人拔出石头上的剑并成为不列颠的至高国王,他很快就会挑拨离间.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">骑士团</font></size></color>\n询问他对比赛的看法.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n确实,这是一场精彩的比赛,活动精彩纷呈!\n来自全国各地的骑士齐聚于此,一较高下!\n\n
+The old warrior would certainly like to have a go at it! But he is far less enthusiastic about becoming High King of Britain. Whoever takes over Uther’s throne will have many an enemy.=老战士肯定想尝试一下! 但他对成为不列颠至高国王的热情要低得多. 无论谁继承了乌瑟尔的王位,都会树敌众多.
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\nThe old warrior would certainly like to have a go at it! But he is far less enthusiastic about becoming High King of Britain. Whoever takes over Uther’s throne will have many an enemy.\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n老战士肯定想尝试一下!\n但他对成为不列颠至高国王的热情要低得多.\n无论谁继承了乌瑟尔的王位,都会树敌众多.\n\n
+0 / 6=0 / 6
+/ 12=/12
+12+=12+
+0 / 7=0 / 7
+22+=22+
+11+=11+
+/ 22=/ 22
+5+=5+
+A knight with an impressive head of blond hair notices our hero signalling that he would like to have a word. The knight greets him.=一位有着一头令人印象深刻的金发的骑士注意到我们的英雄,示意他想谈谈. 骑士向他打招呼.
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Urien</font></size></color>\nA knight with an impressive head of blond hair notices our hero signalling that he would like to have a word. The knight greets him.\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌里安爵士</font></size></color>\n一位有着一头令人印象深刻的金发的骑士注意到我们的英雄,示意他想谈谈.\n骑士向他打招呼.\n\n
+Urien is King of Gorre and King Lot’s rival. “I am married to the most fierce woman in all of Britain. For that reason alone, I will make the best High King this land has ever known!” He laughs.=乌里安是戈尔国王,也是洛特王的对手. "我嫁给了全不列颠最凶猛的女人.仅凭这个原因,我就将成为这片土地上有史以来最好的至高王!" 他笑了.
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Urien</font></size></color>\nA knight with an impressive head of blond hair notices our hero signalling that he would like to have a word. The knight greets him.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Knights Group</font></size></color>\nGreet and introduce ourselves.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Urien</font></size></color>\nThis man, dressed in azure and gold, is called Urien.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Knights Group</font></size></color>\nAsk who he is.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Urien</font></size></color>\nUrien is King of Gorre and King Lot’s rival. “I am married to the most fierce woman in all of Britain. For that reason alone, I will make the best High King this land has ever known!” He laughs.\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌里安爵士</font></size></color>\n一位有着一头令人印象深刻的金发的骑士注意到我们的英雄,示意他想谈谈.\n骑士向他打招呼.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">骑士团</font></size></color>\n打招呼并自我介绍.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌里安爵士</font></size></color>\n这个身穿天蓝色和金色衣服的男子名叫乌里安.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">骑士团</font></size></color>\n问他是谁.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌里安爵士</font></size></color>\n乌里安是戈尔国王,也是洛特王的对手.\n"我嫁给了全不列颠最凶猛的女人.仅凭这个原因,我就将成为这片土地上有史以来最好的至高王!"\n他笑了.\n\n
+Urien was delighted yesterday to see Lot fail to pull the sword from the stone. But Lot must not be underestimated, as he is a warrior and a leader.=乌里安昨天很高兴看到罗得未能从石头上拔出剑. 但罗得不可低估,因为他是一位战士和领袖.
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Urien</font></size></color>\nUrien was delighted yesterday to see Lot fail to pull the sword from the stone. But Lot must not be underestimated, as he is a warrior and a leader.\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌里安爵士</font></size></color>\n乌里安昨天很高兴看到罗得未能从石头上拔出剑.\n但罗得不可低估,因为他是一位战士和领袖.\n\n
+1. Controls=1. 控制
+It is said that this sword just appeared one fine morning. In his opinion, there is enchantment about it all. But, regardless, the knight is determined to try his hand and to succeed!=据说这把剑是在一个晴朗的早晨刚刚出现的. 在他看来,这一切都有着魔力. 但无论如何,骑士决心一试并取得成功!
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Urien</font></size></color>\nUrien was delighted yesterday to see Lot fail to pull the sword from the stone. But Lot must not be underestimated, as he is a warrior and a leader.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Knights Group</font></size></color>\nAsk for more information about the sword in the stone.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Urien</font></size></color>\nIt is said that this sword just appeared one fine morning. In his opinion, there is enchantment about it all. But, regardless, the knight is determined to try his hand and to succeed!\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌里安爵士</font></size></color>\n乌里安昨天很高兴看到罗得未能从石头上拔出剑.\n但罗得不可低估,因为他是一位战士和领袖.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">骑士团</font></size></color>\n询问有关石中剑的更多信息.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌里安爵士</font></size></color>\n据说这把剑是在一个晴朗的早晨刚刚出现的.\n在他看来,这一切都有着魔力.\n但无论如何,骑士决心一试并取得成功!\n\n
+<b>A and D:</b> Move the camera laterally.\n\n<b>Right-click or Spacebar:</b>\n\n• During cutscenes, skip the cutscene if pressed for 3 seconds.\n• During a dialogue, skip the current dialogue line.\n\n<b>Enter:</b> \n\n• During a challenge, validate the challenge.\n• During a combat, end your turn.\n\n<b>Alt:</b> Show interactive zones.\n\n<b>1:</b> Switch Inventory to “Knight's Actions“.\n\n<b>2:</b> Switch Inventory to “Quest Items“. At the Round Table, switch Inventory to “Stables“.\n\n<b>3:</b> Switch Inventory to “Squire“.\n\n<b>4:</b> Switch Inventory to “Magic Spells“.\n\n<b>F1:</b> Switch to “Examine Wounds“.\n\n<b>F2:</b> Switch to “Examine Armour Against Slash Damage“.\n\n<b>F3:</b> Switch to “Examine Armour Against Thrust Damage“.\n\n<b>F4:</b> Switch to “Examine Armour Against Concussion Damage“.\n\n<b>TAB:</b> Toggle between your player knights.\n\n<b>ESC:</b> Open / Close Pause Menu. If inside a sub-menu (Player's Manuel, Eleanor's Book, Magic Grimoire, or the Character Sheet), quits the menu. \n\n<b>G:</b> Open / Close the Magic Grimoire (when available).\n\n<b>L:</b> Open / Close Eleanor’s logbook (when available).\n\n<b>I:</b> Open / Close the Character Sheet (when available).\n\n<b>M:</b> Open / Close the Player’s Manuel (when available).\n\n<b> F :</b> Access the Fast Travel menu.=<b>甲和丁:</b> 横向移动相机.\n\n<b>右键单击或空格键:</b>\n\n• 在过场动画中,如果按住 3 秒,则跳过过场动画.\n• 在对话过程中,跳过当前对话行.\n\n<b>进入:</b> \n\n• 在挑战期间,验证挑战.\n• 在战斗中,结束你的回合.\n\n<b>替代:</b> 显示互动区域.\n\n<b>1:</b> 将库存切换到"骑士的行动".\n\n<b>2:</b> 将库存切换到"任务物品".\n在圆桌会议上,将库存切换到"马厩".\n\n<b>3:</b> 将库存切换为"Squire".\n\n<b>4:</b> 将库存切换为"魔法咒语".\n\n<b>问题一:</b> 切换到"检查伤口".\n\n<b>类别:</b> 切换到"检查护甲是否受到切割伤害".\n\n<b>前:</b> 切换到"检查装甲的推力伤害".\n\n<b>F4</b> 切换到"检查装甲是否受到冲击损伤".\n\n<b>选项卡:</b> 在你的玩家骑士之间切换.\n\n<b>ESC键:</b> 打开/关闭暂停菜单.\n如果位于子菜单(玩家手册/埃莉诺之书/魔法魔法书或角色表)内,则退出菜单. \n\n<b>克:</b> 打开/关闭魔法魔法书(如果有).\n\n<b>长:</b> 打开/关闭埃莉诺的日志(如果有).\n\n<b>我:</b> 打开/关闭角色表(如果可用).\n\n<b>中号:</b> 打开/关闭玩家手册(如果可用).\n\n<b> 弗:</b> 访问"快速旅行"菜单.
+2. The Game Loop=2. 游戏循环
+A game of <i>Legends of the Round Table</i> is made up of several stages that follow one another in a cyclical fashion.=一场游戏 <i>圆桌传奇</i> 由几个阶段组成,这些阶段以循环方式依次进行.
+3. The cards=3. 卡片
+4. Traits=4. 特质
+Your knights' traits are used to describe them in terms of the game rules. They are divided into 3 spheres: Body Sphere, Soul Sphere and Vocation Sphere.\n=您的骑士的特征用于根据游戏规则来描述他们.\n它们分为3个领域:身体领域/灵魂领域和职业领域.\n
+Body traits include : Agility, Strength, Sense and Vigour. These traits tend to decrease with a character's age.\n\n<b>Agility</b>\nAssesses the speed and efficiency of the character's movements. Used in combat for handling melee weapons.\n\n<b>Strength</b>\nMeasures the character's brute strength. Allows the character to lift heavy objects. Also influences damage caused by melee weapons.\n\n<b>Sense</b>\nRepresents the character's ability to think as well as their acuity of perception. Allows you to notice details in the environment. Used in combat for handling ranged weapons.\n\n<b>Vigour</b>\nMeasure of the character's endurance and resistance. Influences resistance to injury. Determines resistance to fatigue.=身体特征包括:敏捷/力量/感知和活力.\n这些特征往往会随着角色年龄的增长而减弱.\n\n<b>敏捷</b>\n评估角色移动的速度和效率.\n在战斗中用于处理近战武器.\n\n<b>力量</b>\n衡量角色的蛮力.\n允许角色举起重物.\n也会影响近战武器造成的伤害.\n\n<b>感觉</b>\n代表角色的思考能力以及感知的敏锐度.\n使您能够注意到环境中的细节.\n在战斗中用于操作远程武器.\n\n<b>活力</b>\n衡量角色的耐力和抵抗力.\n影响对伤害的抵抗力.\n确定抗疲劳性.
+The traits of the soul are : Authority, Grace, Wisdom and Will. These traits define the nature of the character's soul and are therefore immutable over time.\n\n<b>Authority</b>\nA character's ability to be obeyed by peers and subordinates. Ability to persuade. Allows you to maintain morale in combat and command your squire.\n\n<b>Grace</b>\nCreativity and charisma of the character. Allows you to charm, compose a poem or sing. Also allows graceful or acrobatic movement.\n\n<b>Wisdom</b>\nInsight, serenity and depth of the character's spirituality. Helps fight madness and remain calm in stressful situations.\n\n<b>Will</b>\nA character's ability to endure pain and fatigue, as well as persevere to get what they want.=灵魂的特征是:权威/恩典/智慧和意志.\n这些特征定义了角色灵魂的本质,因此随着时间的推移是不可变的.\n\n<b>权威</b>\n角色被同事和下属服从的能力.\n说服能力.\n让你在战斗中保持士气并指挥你的扈从.\n\n<b>优雅</b>\n角色的创造力和魅力.\n让您魅力四射/作诗或唱歌.\n还可以进行优雅或杂技般的动作.\n\n<b>智慧</b>\n人物灵性的洞察力/平静和深度.\n有助于对抗疯狂并在压力情况下保持冷静.\n\n<b>将要</b>\n角色忍受痛苦和疲劳以及坚持获得他们想要的东西的能力.
+5. Inspiration=5. 灵感
+When a knight dies, half of his Inspiration Points will be inherited in equal parts by the knights of the Round Table who were his friends.=当骑士死亡时,他一半的灵感点将由他的好友圆桌骑士平分继承.
+6. The challenges=6. 挑战
+7. Group Cohesion=7. 团队凝聚力
+8. Combats=8. 战斗
+Several situations generate modifiers to attack and defense challenges:\n\n• <b>Height</b>: A mounted fighter receives a +2 bonus against his opponent on foot.\n• <b>Shield</b>: A defender possessing a shield receives a +3 bonus.\n• <b>Coward</b>: A cowardly fighter, i.e. demoralised, receives a -3 malus to all combat challenges.\n• <b>Disarmed</b>: A defender who has no weapons to defend himself (not counting the shield), receives a malus of -6.\n• <b>Destabilised</b>: A destabilised defender receives a -6 malus (in addition to dropping AP to 0).\n• <b>Overwhelmed</b>: A defender who suffers a second attack in the same combat turn receives a malus of -6. If he is the object of a third or more attack, he receives a malus of -12.=有几种情况会产生攻击和防御挑战的修正值:\n\n• <b>高度</b>:骑马的战士对抗步行的对手时获得+2加值.\n• <b>盾</b>:拥有盾牌的防御者获得+3加值.\n• <b>懦夫</b>:一个懦弱的战士,即士气低落,在所有战斗挑战中都会收到 -3 的负面评价.\n• <b>解除武装</b>:没有武器自卫的防御者(不包括盾牌),获得的 减值 为 -6.\n• <b>不稳定</b>:不稳定的防守者会收到 -6 malus(除了将 AP 降至 0).\n• <b>不知所措</b>:在同一战斗回合中遭受第二次攻击的防御者的恶意值为-6.\n如果他成为第三次或更多攻击的目标,他的恶意值为-12.
+9. Magic=9. 魔法
+10. Your knights=10.你的骑士
+In addition to traits (covered in the Cards and traits section), each knight is defined by a number of secondary characteristics that nonetheless play an important strategic and narrative role.=除了特征(在卡牌和特征部分中介绍)之外,每个骑士还由许多次要特征定义,但这些特征仍然发挥着重要的战略和叙事作用.
+A character's vocation determines his or her 4 Vocational Traits and 4 Inspirational Virtues. Since you're playing knights, all your characters have the same Valiant Knight vocation.=角色的职业决定了他或她的 4 种职业特质和 4 种励志美德. 由于你扮演的是骑士,所以你的所有角色都有相同的英勇骑士职业.
+11. Great battles=11.伟大的战斗
+12. Special Rules=12. 特别规则
+This combatant can command the elements and call down lightning on opponents, dealing heavy damage bypassing armour.=这位战士可以指挥元素并向对手召唤闪电,造成绕过盔甲的严重伤害.
+Each turn spent adjacent to a combatant with this trait requires a successful Resistance challenge, with a -2 penalty per opponent beyond the first, or suffer a permanent -1 Poisoned malus.=与具有此特征的战斗员相邻的每个回合都需要成功的抵抗挑战,除了第一个对手之外,每个对手都会受到 -2 惩罚,否则会遭受永久的 -1 中毒恶习.
+This combatant can create two copies of themself. The copies are as powerful as the original but they are destroyed as soon as the original is killed.=该战斗者可以创建自己的两个副本. 复制品与原版一样强大,但一旦原版被杀死,它们就会被摧毁.
+This combatant’s breath ignores armours and causes severe injuries to those it hits.=该战士的吐息无视盔甲,并对击中的人造成严重伤害.
+This helmet can stun an opponent within line of sight, destabilising them for 2 turns.=该头盔可以击晕视线范围内的对手,使其不稳定 2 回合.
+At a distance, this combatant can entrap enemies in a shell of ice. The affected knight is drops to 0 Action Point for two full combat turns.=在远处,这位战士可以将敌人困在冰壳中. 受影响的骑士在两个完整的战斗回合内行动点降至 0.
+This combatant is untrained in swordsmanship and does not move back (recoil) when attacked in melee.=该战斗员未受过剑术训练,在近战中受到攻击时不会后退(后坐力).
+This combatant can grant or receive mercy, and all combat interactions with them are subject to the rules of knightly honor.=该战斗员可以给予或接受仁慈,与他们的所有战斗互动均须遵守骑士荣誉规则.
+Ravaged by despair, this combatant suffers a permanent -3 malus to Attack and Defense scores.=这名战士饱受绝望的摧残,攻击力和防御力得分永久为-3.
+This combatant uses only 1 Action Point (instead of 3) to move an hex in combat.=该战斗员仅使用 1 个行动点(而不是 3 个)在战斗中移动六角形.
+This combatant can unleash a terrifying howl, adding 12 points of Cowardice to its opponents.=这名战斗者可以发出可怕的嚎叫,给对手增加12点怯懦.
+This combatant can make powerful ranged attacks by summoning thorny roots from the ground.=该战士可以通过从地面召唤荆棘根来进行强大的远程攻击.
+13. Video Tutorials=13. 视频教程
+characters receive a number of =角色收到一定数量的 
+of the card played. =打出的牌的数量. 
+receive a number of Fatigue =获得一定数量的疲劳 
+When they defend, characters =当他们防守时,角色 
+Each Action Point left at the =剩下的每个行动点 
+take until they are healed. =直到他们痊愈为止. 
+“Wound Penalty“, which is ="受伤罚金",即 
+they receive a penalty, called =他们受到惩罚,称为 
+The number shown after is the =后面显示的数字是 
+applied to all challenges they =应用于他们所面临的所有挑战 
+When a character is injured, =当角色受伤时, 
+the character has received.=角色已收到.
+total of all Wound Penalties =所有伤害罚分总计 
+Points equal to half the value =积分等于价值的一半 
+value of the card played. =打出的牌的价值. 
+removes 5 Fatigue Points. =消除 5 个疲劳点. 
+Each time they attack, =每次他们进攻时, 
+When this gauge is full, the =当该量表已满时, 
+Fatigue Points equal to the =疲劳点等于 
+Fatigue Modifier decreases by 1.=疲劳调整值减少 1.
+end of a combatant's turn =战斗员回合结束 
+<=<
+>=>
+Become the champion of a noble lady=成为贵妇的冠军
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Knights Group</font></size></color>\nTake leave.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Elias, the herald<sprite name\=Log_Key></font></size></color>\nBefore our hero turns away, Elias says a knight is waiting for Sir Ector farther down the road.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\nWhen Ulfius spots our heroes, he exclaims with earnest joy, “Here is my dear old Ector! Ah, dear friend! How happy I am to see you! And these must be your sons, Kay and Arthur!”\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Knights Group</font></size></color>\nGreet Ector’s old friend Ulfius and introduce Arthur and Kay.\n\n<color\=#DBD0D8><size\=1=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">骑士团</font></size></color>\n拜别.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">埃利亚斯,先驱者<sprite name\=Log_Key></font></size></color>\n在我们的英雄转身离开之前,埃利亚斯说一名骑士正在路的远处等待埃克托爵士.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n当乌尔菲乌斯看到我们的英雄时,他真诚地高兴地喊道:"这是我亲爱的老埃克托!啊,亲爱的朋友!见到你我多么高兴!这些一定是你的儿子凯和亚瑟!"\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">骑士团</font></size></color>\n向埃克托的老朋友乌尔菲斯打招呼,并介绍亚瑟和凯.\n\n<color\=#DBD0D8><尺寸\=1
