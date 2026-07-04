@@ -1,0 +1,13 @@
+*.zip
+*.7z
+*.log
+*.tmp
+*.bak
+*.manualbak
+*.sanitizebak
+*.punctbak
+__pycache__/
+.venv/
+dist/
+build/
+

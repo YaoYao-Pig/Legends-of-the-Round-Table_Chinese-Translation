@@ -1,0 +1,64 @@
+name: Build release package
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build package
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+
+          $tag = $env:GITHUB_REF_NAME
+          $packageName = "LotRT_Chinese_Translation_$tag"
+          $staging = Join-Path $env:RUNNER_TEMP $packageName
+          $downloads = Join-Path $env:RUNNER_TEMP 'downloads'
+
+          New-Item -ItemType Directory -Force -Path $staging, $downloads | Out-Null
+
+          function Download-File {
+            param(
+              [Parameter(Mandatory=$true)][string]$Url,
+              [Parameter(Mandatory=$true)][string]$OutFile
+            )
+            Write-Host "Downloading $Url"
+            Invoke-WebRequest -Uri $Url -OutFile $OutFile -MaximumRedirection 10 -Headers @{ 'User-Agent' = 'LotRT-Chinese-Translation-Release' }
+          }
+
+          $bepinexZip = Join-Path $downloads 'BepInEx-Unity.IL2CPP-win-x64.zip'
+          $autoTranslatorZip = Join-Path $downloads 'XUnity.AutoTranslator-BepInEx-IL2CPP.zip'
+
+          Download-File 'https://builds.bepinex.dev/projects/bepinex_be/785/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.785%2B6abdba4.zip' $bepinexZip
+          Download-File 'https://github.com/bbepis/XUnity.AutoTranslator/releases/download/v5.6.1/XUnity.AutoTranslator-BepInEx-IL2CPP-5.6.1.zip' $autoTranslatorZip
+
+          Expand-Archive -LiteralPath $bepinexZip -DestinationPath $staging -Force
+          Expand-Archive -LiteralPath $autoTranslatorZip -DestinationPath $staging -Force
+
+          Copy-Item -Path (Join-Path $env:GITHUB_WORKSPACE 'package_overlay\*') -Destination $staging -Recurse -Force
+          Copy-Item -LiteralPath (Join-Path $env:GITHUB_WORKSPACE 'assets\arialuni_sdf_u2019') -Destination (Join-Path $staging 'arialuni_sdf_u2019') -Force
+          Copy-Item -LiteralPath (Join-Path $env:GITHUB_WORKSPACE 'README.md') -Destination (Join-Path $staging 'README.md') -Force
+          Copy-Item -LiteralPath (Join-Path $env:GITHUB_WORKSPACE 'CHANGELOG.md') -Destination (Join-Path $staging 'CHANGELOG.md') -Force
+          Copy-Item -LiteralPath (Join-Path $env:GITHUB_WORKSPACE 'THIRD_PARTY.md') -Destination (Join-Path $staging 'THIRD_PARTY.md') -Force
+
+          $zipPath = Join-Path $env:GITHUB_WORKSPACE "$packageName.zip"
+          Compress-Archive -Path (Join-Path $staging '*') -DestinationPath $zipPath -Force
+
+          Write-Host "Built $zipPath"
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          body_path: RELEASE_NOTES.md
+          files: LotRT_Chinese_Translation_${{ github.ref_name }}.zip

@@ -1,0 +1,276 @@
+Anne Azéma=安妮.阿泽玛
+from=来自
+The Boston Camerata=波士顿卡梅拉塔
+in collaboration with=与合作
+Load game=加载游戏
+ 0= 0
+<line-height\=100%>in a rock appeared in London. Reputed as a wise man, Merlin declared that whoever succeeded in withdrawing the sword from the stone would become the High King of Britain.\n\n<size\=300%><sprite name\=T></size>he news spread through the <line-indent\=18%>kingdom.</line-indent> And so Sir Kay, who had just been knighted, decided to attend the tournament, accompanied by his father, Ector, and his younger brother and squire, Arthur.=<line-height\=100%>在一块岩石中出现在伦敦.\n被誉为智者的梅林宣称,谁能成功从石头中拔出剑,谁就将成为不列颠至高国王.\n\n<size\=300%><sprite name\=T></size>他的消息传遍了 <line-indent\=18%>王国.</line-indent> 因此,刚刚被封为爵士的凯爵士决定在他的父亲埃克托和他的弟弟兼侍从亚瑟的陪同下参加比赛.
+spriitehe news spread through the kingd=精灵的消息传遍了国王
+Bris de lance=矛断裂
+Se déplacer\n=移动\n
+Pour se déplacer maintenir le clic droit de la souris sur la zone du sol. Lorsque le \nPour se déplacer maintenir le clic droit de la souris sur la zone du sol. Lorsque le =要移动,请在地面区域上按住鼠标右键单击.\n当要移动时,按住鼠标右键单击地面区域.\n当 
++5: Amulette de Saint Julien l'Hospitalier=+5:医院骑士圣朱利安护身符
+<size\=70%>AD.</size>0=<size\=70%>公元</size>0
+-5: Malus de fatigue\n=-5:疲劳惩罚\n
+-15=-15
+Quest Description=任务描述
+Quest Entry Descriptions=任务条目描述
+Quest Journal=探索日记
+Active Quests=主动任务
+Completed Quests=已完成的任务
+Active=积极的
+Completed=完全的
+Close=关闭
+Response Button=响应按钮
+<size\=70%>AD.</size>510=<size\=70%>公元</size>510
+<size\=70%>AD.</size> 517=<size\=70%>公元</size>517
+Sir Ector=埃克托爵士
+ 120= 120
+0 / 8=0 / 8
+/ 8=/8
+8+=8+
+4+=4+
+2+=2+
+6=6
+5=5
+3=3
+2=2
+1=1
+4=4
+Ector, Kay and Arthur arrive in London after a long journey. The herald goes to announce the second day of the tournament.=艾克特/凯和亚瑟经过长途旅行抵达伦敦. 先驱报将宣布比赛第二天的消息.
+New location discovered: The path to the lists=发现新位置:列表的路径
+The London Tournament=伦敦锦标赛
+<line-height\=100%><align\="left"><color\=#DBD0D8><line-height\=300%><size\=55.6><font\="UncialgotischEdited SDF">The London Tournament</font></size><line-height\=100%>\n\n\n</color></align><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Narrator</font></size></color>\nEctor, Kay and Arthur arrive in London after a long journey. The herald goes to announce the second day of the tournament.\n\n=<line-height\=100%><align\="left"><color\=#DBD0D8><line-height\=300%><size\=55.6><font\="UncialgotischEdited SDF">伦敦锦标赛</font></size><line-height\=100%>\n\n\n</color></align><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">旁白</font></size></color>\n艾克特/凯和亚瑟经过长途旅行抵达伦敦.\n先驱报将宣布比赛第二天的消息.\n\n
+<line-height\=100%><align\="left"><color\=#DBD0D8><line-height\=300%><size\=55.6><font\="UncialgotischEdited SDF">The London Tournament</font></size><line-height\=100%>\n\n\n</color></align><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Narrator</font></size></color>\nEctor, Kay and Arthur arrive in London after a long journey. The herald goes to announce the second day of the tournament.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Narrator</font></size></color>\nUther High King, all this day is for you;\nSlain by Saxons, oh so brave and so true!\nVictors you will pull the sword as your due!\n\n=<line-height\=100%><align\="left"><color\=#DBD0D8><line-height\=300%><size\=55.6><font\="UncialgotischEdited SDF">伦敦锦标赛</font></size><line-height\=100%>\n\n\n</color></align><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">旁白</font></size></color>\n艾克特/凯和亚瑟经过长途旅行抵达伦敦.\n先驱报将宣布比赛第二天的消息.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">旁白</font></size></color>\n乌瑟尔至高王,这一天都是为了你;\n被撒克逊人杀死,哦,多么勇敢,多么真实!\n胜利者,你将拔出你应得的剑!\n\n
+ther High King, all this day is for you;\nSlain by Saxons, oh so brave and so true!\nVictors you will pull the sword as your due!=至高王,这一天都是为了你;\n被撒克逊人杀死,哦,多么勇敢,多么真实!\n胜利者,你将拔出你应得的剑!
+<size\=365%><sprite name\=U></size>=<size\=365%><sprite name\=U></size>
+<line-height\=100%><align\="left"><color\=#DBD0D8><line-height\=300%><size\=55.6><font\="UncialgotischEdited SDF">The London Tournament</font></size><line-height\=100%>\n\n\n</color></align><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Narrator</font></size></color>\nEctor, Kay and Arthur arrive in London after a long journey. The herald goes to announce the second day of the tournament.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Narrator</font></size></color>\nUther High King, all this day is for you;\nSlain by Saxons, oh so brave and so true!\nVictors you will pull the sword as your due!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Narrator</font></size></color>\nMen from all this land so wide,\nNow do stand here side by side-\nOh what gallantry and pride!\n\n=<line-height\=100%><align\="left"><color\=#DBD0D8><line-height\=300%><size\=55.6><font\="UncialgotischEdited SDF">伦敦锦标赛</font></size><line-height\=100%>\n\n\n</color></align><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">旁白</font></size></color>\n艾克特/凯和亚瑟经过长途旅行抵达伦敦.\n先驱报将宣布比赛第二天的消息.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">旁白</font></size></color>\n乌瑟尔至高王,这一天都是为了你;\n被撒克逊人杀死,哦,多么勇敢,多么真实!\n胜利者,你将拔出你应得的剑!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">旁白</font></size></color>\n来自四面八方的人们,现在并肩站在这里--哦,多么英勇和自豪!\n\n
+en from all this land so wide,\nNow do stand here side by side—\nOh what gallantry and pride!=来自这片如此广阔的土地,现在并肩站在这里--哦,多么英勇和自豪!
+<size\=365%><sprite name\=M></size>=<size\=365%><sprite name\=M></size>
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Narrator</font></size></color>\nHow the hardy men did shine, by their valour and their ardour yesterday!\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">旁白</font></size></color>\n昨天,这些勇敢的人们凭借他们的勇气和热情,是多么闪耀啊!\n\n
+ow the hardy men did shine, by their valour and their ardour yesterday!=昨天,这些勇敢的人们确实因他们的英勇和热情而闪闪发光!
+<size\=365%><sprite name\=H></size>=<size\=365%><sprite name\=H></size>
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Narrator</font></size></color>\nHow the hardy men did shine, by their valour and their ardour yesterday!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Narrator</font></size></color>\nBut the boldest of them all, The King of Orkney, was the victor in the fray!\nOh the blood and agony! The fearful cries when ladies saw the helmets splay!\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">旁白</font></size></color>\n昨天,这些勇敢的人们凭借他们的勇气和热情,是多么闪耀啊!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">旁白</font></size></color>\n但他们中最勇敢的人,奥克尼国王,是这场战斗的胜利者!\n哦,鲜血和痛苦!\n当女士们看到头盔张开时,她们发出可怕的尖叫声!\n\n
+ut the boldest of them all, The King of Orkney, was the victor in the fray!\nOh the blood and agony! The fearful cries when ladies saw the helmets splay!=但他们中最勇敢的人,奥克尼国王,是这场战斗的胜利者!\n哦,鲜血和痛苦!\n当女士们看到头盔张开时,她们发出可怕的尖叫声!
+<size\=365%><sprite name\=B></size>=<size\=365%><sprite name\=B></size>
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Narrator</font></size></color>\nHow the hardy men did shine, by their valour and their ardour yesterday!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Narrator</font></size></color>\nBut the boldest of them all, The King of Orkney, was the victor in the fray!\nOh the blood and agony! The fearful cries when ladies saw the helmets splay!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Narrator</font></size></color>\nAll eyes were on King Lot, he seized the sword in stone, \nBut it refused to give, he will not have the throne.\nFor it is worthiness, not strength that must be shown!\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">旁白</font></size></color>\n昨天,这些勇敢的人们凭借他们的勇气和热情,是多么闪耀啊!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">旁白</font></size></color>\n但他们中最勇敢的人,奥克尼国王,是这场战斗的胜利者!\n哦,鲜血和痛苦!\n当女士们看到头盔张开时,她们发出可怕的尖叫声!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">旁白</font></size></color>\n所有人的目光都集中在罗得王身上,他夺取了石中剑,但剑却不肯交出,他将得不到王位.\n因为必须表现的是价值,而不是力量!\n\n
+ll eyes were on King Lot, he seized the sword in stone, \nBut it refused to give, he will not have the throne.\nFor it is worthiness, not strength that must be shown!=所有的目光都集中在罗得王身上,他抓住了石中剑,但它拒绝放弃,他不会拥有王位.\n因为必须表现的是价值,而不是力量!
+<size\=365%><sprite name\=A></size>=<size\=365%><sprite name\=A></size>
+The group now has 3 member(s).=该团体现有成员3人.
+/5=/5
+Our knights respectfully salute the man dressed in Uther Pendragon’s colors. “Greetings, sires, and welcome to London!” he exclaims. “I am Elias, herald of this city!”=我们的骑士们恭敬地向身穿乌瑟尔.潘德拉贡颜色服装的男子致敬. "您好,先生们,欢迎来到伦敦!" 他惊呼道. "我是埃利亚斯,这座城市的使者!"
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Narrator</font></size></color>\nHow the hardy men did shine, by their valour and their ardour yesterday!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Narrator</font></size></color>\nBut the boldest of them all, The King of Orkney, was the victor in the fray!\nOh the blood and agony! The fearful cries when ladies saw the helmets splay!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Narrator</font></size></color>\nAll eyes were on King Lot, he seized the sword in stone, \nBut it refused to give, he will not have the throne.\nFor it is worthiness, not strength that must be shown!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Elias, the herald</font></size></color>\nOur knights respectfully salute the man dressed in Uther Pendragon's colors. "Greetings, sires, and welcome to London!" he exclaims. "I am Elias, herald of this city!"\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">旁白</font></size></color>\n昨天,这些勇敢的人们凭借他们的勇气和热情,是多么闪耀啊!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">旁白</font></size></color>\n但他们中最勇敢的人,奥克尼国王,是这场战斗的胜利者!\n哦,鲜血和痛苦!\n当女士们看到头盔张开时,她们发出可怕的尖叫声!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">旁白</font></size></color>\n所有人的目光都集中在罗得王身上,他夺取了石中剑,但剑却不肯交出,他将得不到王位.\n因为必须表现的是价值,而不是力量!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">埃利亚斯,先驱者</font></size></color>\n我们的骑士们恭敬地向身穿乌瑟尔.潘德拉贡颜色服装的男子致敬.\n"您好,先生们,欢迎来到伦敦!"\n他惊呼道.\n"我是埃利亚斯,这座城市的使者!"\n\n
+The group's cohesion has changed and is now Excellent.=团队的凝聚力发生了变化,现在非常好.
+“It is a pleasure to see you at this illustrious tournament,” he says cheerfully. “By the way, Sir Ector and Sir Kay, you are fighting in the main event later today.”="很高兴在这场杰出的锦标赛上见到你,"他高兴地说. "顺便说一句,埃克托爵士和凯爵士,你们将在今天晚些时候的主赛事中交锋."
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Elias, the herald<sprite name\=Log_Key></font></size></color>\n"It is a pleasure to see you at this illustrious tournament," he says cheerfully. "By the way, Sir Ector and Sir Kay, you are fighting in the main event later today."\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">埃利亚斯,先驱者<sprite name\=Log_Key></font></size></color>\n"很高兴在这场杰出的锦标赛上见到你,"他高兴地说.\n"顺便说一句,埃克托爵士和凯爵士,你们将在今天晚些时候的主赛事中交锋."\n\n
+<sprite name\=Quit_Conversation> Take leave.=<sprite name\=Quit_Conversation> 拜别.
+Ask for more information about the sword in the stone.=询问有关石中剑的更多信息.
+Ask him about King Lot, who won the previous day’s battles but failed to pull the sword from the stone.=向他询问洛特王的情况,他赢得了前一天的战斗,但未能从石头中拔出剑.
+Ask him about the battle that awaits us in the large lists.=向他询问在大名单中等待着我们的战斗.
+Sir Kay and Sir Ector must fight Sir Agwisance and Sir Meliant of Lis, on horseback. They are formidable opponents.=凯爵士和埃克托爵士必须骑马与利斯的阿格维桑斯爵士和梅利安特爵士作战. 他们是强大的对手.
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Elias, the herald<sprite name\=Log_Key></font></size></color>\n"It is a pleasure to see you at this illustrious tournament," he says cheerfully. "By the way, Sir Ector and Sir Kay, you are fighting in the main event later today."\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Knights Group</font></size></color>\nAsk him about the battle that awaits us in the large lists.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Elias, the herald</font></size></color>\nSir Kay and Sir Ector must fight Sir Agwisance and Sir Meliant of Lis, on horseback. They are formidable opponents.\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">埃利亚斯,先驱者<sprite name\=Log_Key></font></size></color>\n"很高兴在这场杰出的锦标赛上见到你,"他高兴地说.\n"顺便说一句,埃克托爵士和凯爵士,你们将在今天晚些时候的主赛事中交锋."\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">骑士团</font></size></color>\n向他询问在大名单中等待着我们的战斗.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">埃利亚斯,先驱者</font></size></color>\n凯爵士和埃克托爵士必须骑马与利斯的阿格维桑斯爵士和梅利安特爵士作战.\n他们是强大的对手.\n\n
+/ 6=/6
+6+=6+
+3+=3+
+1+=1+
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Narrator</font></size></color>\nMen from all this land so wide,\nNow do stand here side by side—\nOh what gallantry and pride!\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">旁白</font></size></color>\n来自四面八方的人们,现在并肩站在这里--哦,多么英勇和自豪!\n\n
+You have 0 points out of 12.=你有 0/12 点.
+knights in your group.=职业点数.
+Vocation Point to each of the =每位骑士 1 点
+Point received also gives 1 =荣耀还会给予
+to 12 Glory Points. Each Glory =12 点荣耀.每点
+has the potential to reward up =最多可获得
+this adventure. Each adventure =荣耀点.每次冒险
+Glory points accumulated in =本次冒险累计
+Adventure glory points=冒险荣耀点数
+<line-height\=100%>rrator</font></size></color>\nAll eyes were on King Lot, he seized the sword in stone, \nBut it refused to give, he will not have the throne.\nFor it is worthiness, not strength that must be shown!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Elias, the herald</font></size></color>\nOur knights respectfully salute the man dressed in Uther Pendragon’s colors. “Greetings, sires, and welcome to London!” he exclaims. “I am Elias, herald of this city!”\n\n=<line-height\=100%>阅读器</font></size></color>\n所有人的目光都集中在罗得王身上,他夺取了石中剑,但剑却不肯交出,他将得不到王位.\n因为必须表现的是价值,而不是力量!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">埃利亚斯,先驱者</font></size></color>\n我们的骑士们恭敬地向身穿乌瑟尔.潘德拉贡颜色服装的男子致敬.\n"您好,先生们,欢迎来到伦敦!"\n他惊呼道.\n"我是埃利亚斯,这座城市的使者!"\n\n
+Assesses the rapidity and efficiency of the character's gestures. Allows the character to dodge and handle weapons in combat.=评估角色手势的速度和效率. 允许角色在战斗中躲避和操作武器.
+<color\=#DEDE91>C</color>ontinue=<color\=#DEDE91>继续</color>
+<color\=#DEDE91>R</color>estart battle</size></color>=<color\=#DEDE91>重新开始战斗</color>
+<color\=#DEDE91>A</color>bandonner la quête</size></color>=<color\=#DEDE91>放弃任务</color>
+<color\=#DEDE91>O</color>ptions=<color\=#DEDE91>选项</color>
+<color\=#DEDE91>Q</color>uit=<color\=#DEDE91>退出</color>
+<color\=#DEDE91>M</color>ain Menu=<color\=#DEDE91>主菜单</color>
+Learn more about Agwisance and Meliant.=了解有关 Agwisance 和 Meliant 的更多信息.
+Agwisance is the vassal of King Lot, who was the victor yesterday, on the first day of the tournament. Like his sovereign, Agwisance is an outstanding fighter. He is known to be feisty and insolent.=阿格维桑斯是国王洛特的封臣,他是昨天比赛第一天的胜利者. 和他的君主一样,阿格维桑斯也是一位出色的战士. 众所周知,他脾气暴躁/傲慢无礼.
+Meliant, meanwhile, is a promising young knight. He has great strength, yet he is contemptuous and immature.=与此同时,梅里安特是一位有前途的年轻骑士. 他实力强大,却心怀轻蔑,不成熟.
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Elias, the herald</font></size></color>\nSir Kay and Sir Ector must fight Sir Agwisance and Sir Meliant of Lis, on horseback. They are formidable opponents.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Knights Group</font></size></color>\nLearn more about Agwisance and Meliant.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Elias, the herald</font></size></color>\nAgwisance is the vassal of King Lot, who was the victor yesterday, on the first day of the tournament. Like his sovereign, Agwisance is an outstanding fighter. He is known to be feisty and insolent.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Elias, the herald</font></size></color>\nMeliant, meanwhile, is a promising young knight. He has great strength, yet he is contemptuous and immature.\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">埃利亚斯,先驱者</font></size></color>\n凯爵士和埃克托爵士必须骑马与利斯的阿格维桑斯爵士和梅利安特爵士作战.\n他们是强大的对手.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">骑士团</font></size></color>\n了解有关 Agwisance 和 Meliant 的更多信息.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">埃利亚斯,先驱者</font></size></color>\n阿格维桑斯是国王洛特的封臣,他是昨天比赛第一天的胜利者.\n和他的君主一样,阿格维桑斯也是一位出色的战士.\n众所周知,他脾气暴躁/傲慢无礼.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">埃利亚斯,先驱者</font></size></color>\n与此同时,梅里安特是一位有前途的年轻骑士.\n他实力强大,却心怀轻蔑,不成熟.\n\n
+<color\=#DEDE91><size\=40>Return to main menu?</size></color>\nYour progress will resume from the last save.=<color\=#DEDE91><size\=40>返回主菜单?</size></color>\n您的进度将从上次保存开始恢复.
+When High King Uther died, Merlin, a very wise enchanter indeed, put a sword into the stone in front of St. Paul’s Cathedral. Whoever manages to remove it will be Uther’s successor!=当至高王乌瑟尔去世时,梅林这位非常聪明的魔法师将一把剑插入了圣保罗大教堂前的石头中. 谁能把它移除,谁就成为乌瑟尔的继承人!
+And that is the reason for this tournament. Every knight who wins the day’s events earns a turn at trying to pull out the sword.=这就是举办本次比赛的原因. 每位赢得当天比赛的骑士都有机会尝试拔出剑.
+Before our hero turns away, Elias says a knight is waiting for Sir Ector farther down the road.=在我们的英雄转身离开之前,埃利亚斯说一名骑士正在路的远处等待埃克托爵士.
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Elias, the herald<sprite name\=Log_Key></font></size></color>\nBefore our hero turns away, Elias says a knight is waiting for Sir Ector farther down the road.\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">埃利亚斯,先驱者<sprite name\=Log_Key></font></size></color>\n在我们的英雄转身离开之前,埃利亚斯说一名骑士正在路的远处等待埃克托爵士.\n\n
+Meet the man mentionned by the herald=认识一下先驱报提到的那个人
+Fight Agwisance and Meliant de Lys on horse=骑马与阿格维桑斯和梅利安特.德.里斯战斗
+Ask the herald for precisions on the combat (optional)=向先驱询问战斗的精确性(可选)
+Participate in the first combat of the day=参加当天的第一场战斗
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Narrator</font></size></color>\nMen from all this land so wide,\nNow do stand here side by side—\nOh what gallantry and pride!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Narrator</font></size></color>\nHow the hardy men did shine, by their valour and their ardour yesterday!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Narrator</font></size></color>\nBut the boldest of them all, The King of Orkney, was the victor in the fray!\nOh the blood and agony! The fearful cries when ladies saw the helmets splay!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Na=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">旁白</font></size></color>\n来自四面八方的人们,现在并肩站在这里--哦,多么英勇和自豪!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">旁白</font></size></color>\n昨天,这些勇敢的人们凭借他们的勇气和热情,是多么闪耀啊!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">旁白</font></size></color>\n但他们中最勇敢的人,奥克尼国王,是这场战斗的胜利者!\n哦,鲜血和痛苦!\n当女士们看到头盔张开时,她们发出可怕的尖叫声!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">已经
+2560x1440=2560x1440
+Find the man mentionned by the herald=找到先驱者提到的那个人
+When Ulfius spots our heroes, he exclaims with earnest joy, “Here is my dear old Ector! Ah, dear friend! How happy I am to see you! And these must be your sons, Kay and Arthur!”=当乌尔菲乌斯看到我们的英雄时,他真诚地高兴地喊道:"这是我亲爱的老埃克托!啊,亲爱的朋友!见到你我多么高兴!这些一定是你的儿子凯和亚瑟!"
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Elias, the herald<sprite name\=Log_Key></font></size></color>\nBefore our hero turns away, Elias says a knight is waiting for Sir Ector farther down the road.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\nWhen Ulfius spots our heroes, he exclaims with earnest joy, “Here is my dear old Ector! Ah, dear friend! How happy I am to see you! And these must be your sons, Kay and Arthur!”\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">埃利亚斯,先驱者<sprite name\=Log_Key></font></size></color>\n在我们的英雄转身离开之前,埃利亚斯说一名骑士正在路的远处等待埃克托爵士.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n当乌尔菲乌斯看到我们的英雄时,他真诚地高兴地喊道:"这是我亲爱的老埃克托!啊,亲爱的朋友!见到你我多么高兴!这些一定是你的儿子凯和亚瑟!"\n\n
+Greet Ector’s old friend Ulfius and introduce Arthur and Kay.=向埃克托的老朋友乌尔菲斯打招呼,并介绍亚瑟和凯.
+Ulfius is delighted. “What a long time it has been, good old Ector! Let’s have a friendly duel on foot, just you and me, to see which of us has the oldest bones!”=乌尔菲乌斯很高兴. "好久不见,老艾克托!让我们徒步来一场友好的决斗,就你和我,看看谁的骨头最古老!"
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Elias, the herald<sprite name\=Log_Key></font></size></color>\nBefore our hero turns away, Elias says a knight is waiting for Sir Ector farther down the road.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\nWhen Ulfius spots our heroes, he exclaims with earnest joy, “Here is my dear old Ector! Ah, dear friend! How happy I am to see you! And these must be your sons, Kay and Arthur!”\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Knights Group</font></size></color>\nGreet Ector’s old friend Ulfius and introduce Arthur and Kay.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\nUlfius is delighted. “What a long time it has been, good old Ector! Let’s have a friendly duel on foot, just you and me, to see which of us has the oldest bones!”\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">埃利亚斯,先驱者<sprite name\=Log_Key></font></size></color>\n在我们的英雄转身离开之前,埃利亚斯说一名骑士正在路的远处等待埃克托爵士.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n当乌尔菲乌斯看到我们的英雄时,他真诚地高兴地喊道:"这是我亲爱的老埃克托!啊,亲爱的朋友!见到你我多么高兴!这些一定是你的儿子凯和亚瑟!"\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">骑士团</font></size></color>\n向埃克托的老朋友乌尔菲斯打招呼,并介绍亚瑟和凯.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n乌尔菲乌斯很高兴.\n"好久不见,老艾克托!让我们徒步来一场友好的决斗,就你和我,看看谁的骨头最古老!"\n\n
+He shows his former companion the blunt weapons they’d be using. “But only to the first touché,” he adds.=他向他的前同伴展示了他们将使用的钝器. "但仅限于第一次接触,"他补充道.
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Elias, the herald<sprite name\=Log_Key></font></size></color>\nBefore our hero turns away, Elias says a knight is waiting for Sir Ector farther down the road.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\nWhen Ulfius spots our heroes, he exclaims with earnest joy, “Here is my dear old Ector! Ah, dear friend! How happy I am to see you! And these must be your sons, Kay and Arthur!”\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Knights Group</font></size></color>\nGreet Ector’s old friend Ulfius and introduce Arthur and Kay.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\nUlfius is delighted. “What a long time it has been, good old Ector! Let’s have a friendly duel on foot, just you and me, to see which of us has the oldest bones!”\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius<sprite name\=Log_Key></font></size></color>\nHe shows his former companion the blunt weapons they’d be using. “But only to the first touché,” he adds.\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">埃利亚斯,先驱者<sprite name\=Log_Key></font></size></color>\n在我们的英雄转身离开之前,埃利亚斯说一名骑士正在路的远处等待埃克托爵士.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n当乌尔菲乌斯看到我们的英雄时,他真诚地高兴地喊道:"这是我亲爱的老埃克托!啊,亲爱的朋友!见到你我多么高兴!这些一定是你的儿子凯和亚瑟!"\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">骑士团</font></size></color>\n向埃克托的老朋友乌尔菲斯打招呼,并介绍亚瑟和凯.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n乌尔菲乌斯很高兴.\n"好久不见,老艾克托!让我们徒步来一场友好的决斗,就你和我,看看谁的骨头最古老!"\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士<sprite name\=Log_Key></font></size></color>\n他向他的前同伴展示了他们将使用的钝器.\n"但仅限于第一次接触,"他补充道.\n\n
+<sprite name\=Conversation_Fight> Accept the duel.=<sprite name\=Conversation_Fight> 接受决斗.
+Ector and Ulfius prepare for the battle, both quite excited to fight each other once again!=艾克托和乌尔菲斯做好了战斗准备,两人都非常兴奋能够再次交锋!
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Knights Group</font></size></color>\nAccept the duel.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\nEctor and Ulfius prepare for the battle, both quite excited to fight each other once again!\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">骑士团</font></size></color>\n接受决斗.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n艾克托和乌尔菲斯做好了战斗准备,两人都非常兴奋能够再次交锋!\n\n
+/3=/3
+Remaining cards: 51\nRemaining Grail: 8=剩余卡牌:51 剩余圣杯:8
+Sir Ulfius=乌尔菲乌斯爵士
+10=10
+Sir Ector faces a defense challenge=埃克托爵士面临防守挑战
++=+
+15=15
+<sprite name\=Agilite> Agility=<sprite name\=Agilite> 敏捷
+\==\=
+<color\=#C59940>Difficulty:</color> 20 =<color\=#C59940>难度:</color> 20 
+ (Largesse) against Sir Ulfius= (Largesse)对抗乌尔菲乌斯爵士
++3 Troubadour Mode Bonus    \n+3 Shield defense  advantage  \n=+3 游吟诗人模式加成 +3 盾牌防御优势  \n
+-5=-5
+3 maximum points available : Love (Spring)=最高 3 分:爱情(春天)
+-2=-2
+18=18
+-1=-1
++2 Fatigue Points=+2 疲劳点
+-6=-6
++12 Fatigue Points=+12 疲劳点
+-5 Fatigue Points=-5 疲劳点
+major leg wounds. =腿部主要伤口. 
+Allows you to double the =让您可以加倍 
+Action Point Cost: 3=行动点成本:3
+Run=跑步
+better than -3.\r=好于-3.\r
+without going through a squire.\r=无需通过乡绅.\r
+the shield on their shield belt =他们的盾牌腰带上的盾牌 
+Allows the character to equip =允许角色装备 
+Action Point Cost: 1=行动点成本:1
+belt=腰带
+Equip shield from shield =从盾牌装备盾牌 
+your shield belt.=你的盾带.
+A shield must be equiped on =必须装备盾牌 
+Malus if mounted has to be =减值(如果已安装)必须是 
+Fatigue or Fatigue (Steed) =疲劳还是疲劳(骏马) 
+have no major wounds.=没有重大伤口.
+On horse, your mount needs to =在马背上,你的坐骑需要 
+On foot, you need to have no =步行时,您无需 
+your scabbard.=你的刀鞘.
+A weapon must be equiped in =必须装备武器 
+Agility + Melee when on foot.=步行时敏捷+近战.
+Aimed Thrust Attack=定向突刺攻击
+weapon. Very effective except =武器. 非常有效除了 
+Strike with the point of your =用你的要点攻击 
+armour.=盔甲.
+against riveted mail and plate =对抗铆接的邮件和板 
+light armour and gambesons.=轻甲和甘伯森.
+weapon. More effective against =武器. 更有效对抗 
+Strike with the edge of your =用你的边缘攻击 
+Action Point Cost: 2=行动点成本:2
+Aimed Slash Attack=瞄准斩击攻击
+mounted.=安装.
+Agility + Cavalry when =敏捷+骑兵时 
+A slash-capable weapon must =具有斩击能力的武器必须 
+be equiped.=装备齐全.
+Card Value x 1=卡值 x 1
+scabbard without going =出鞘不走 
+the weapon contained in their =他们所包含的武器 
+through a squire.\r=通过一个乡绅.\r
+Knight\nHonorable\n=骑士\n尊敬的\n
+Unsheath=出鞘
+Attack: +0=攻击力:+0
+Modifiers:=修饰符:
+Requirements:=要求:
+Damage Type:=损坏类型:
+starting with the fourth hex.=从第四个十六进制开始.
+Fatigue Points (Steed) per hex, =每十六进制的疲劳点(骏马), 
+You cannot use the Charge =您无法使用收费 
+of combat.\r=的战斗.\r
+-=-
+9=9
+ (Love) against Sir Ulfius= (爱)反对乌尔菲乌斯爵士
+-6 Destabilised    \n=-6 不稳定    \n
+-11=-11
+distance covered in one round =一回合所经过的距离 
+Mounted, running costs 2 =安装后,运行成本 2 
+run with a horse.=与马一起奔跑.
+Fatigue Cost:=疲劳成本:
+On foot, running costs 6 =步行,跑步花费6 
+attack in the same round you =在同一轮攻击你 
+starting with the second hex.\r=从第二个十六进制开始.\r
+Traits:=特征:
+Fatigue Points per hex, =每十六进制疲劳点, 
+3 maximum points available : Prowess (Summer)=3 个最高可用点:实力(夏季)
+-7=-7
+3 maximum points available : Loyalty (Winter)=3 个最高可用积分:忠诚度(冬季)
+13=13
+-3=-3
+17=17 号
+8=8
+Remaining cards: 50\nRemaining Grail: 8=剩余卡牌:50 剩余圣杯:8
++4 Fatigue Points=+4 疲劳点
+-13=-13
+Courtesy challenge against 12 + =礼节性挑战12+ 
+Target must succeed Wisdom + =目标必须成功智慧+ 
+be knights.=成为骑士.
+7=7
+ (Loyalty) against Sir Ulfius= (忠诚)反对乌尔菲乌斯爵士
+-6 Destabilised    \n-1 Fatigue    \n=-6 不稳定 -1 疲劳    \n
++1 Fatigue    (opponent) \n+3 Troubadour Mode Bonus    \n+3 Shield defense  advantage  \n=+1 疲劳(对手) +3 游吟诗人模式加成 +3 盾牌防御优势  \n
+-9=-9
+Opulence Point.=富裕点.
+the adventure and will lose 1 =冒险并会失去 1 
+3 maximum points available : Largesse (Autumn)=3 最高可用积分:Laresse(秋季)
+16=16
+Remaining cards: 49\nRemaining Grail: 8=剩余卡牌:49 剩余圣杯:8
+Challenge failed + Card of same inspiration. Your armour has a 100% chance of breaking=挑战失败+同灵感卡. 你的盔甲有 100% 的几率破裂
+Margin between 0 and 2. Your shield has a 33% chance of breaking=差额在 0 到 2 之间.你的盾牌有 33% 的几率破裂
++10 Fatigue Points=+10 疲劳点
+-3 Loyalty (Winter)=-3 忠诚度(冬季)
++3 Fatigue Points=+3 疲劳点
++1 Prowess (Summer)=+1 实力(夏季)
+Exhausted, the two friends decide to call it quits! At this rate, they won’t last long, Ulfius laughs. Ector catches his breath, then thanks his friend for the fight.=两个朋友精疲力尽,决定分手! 按照这个速度,他们不会持续太久,乌尔菲斯笑道. 艾克特喘了口气,然后感谢他的朋友为这场战斗做出了贡献.
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Knights Group</font></size></color>\nAccept the duel.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\nEctor and Ulfius prepare for the battle, both quite excited to fight each other once again!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\nExhausted, the two friends decide to call it quits! At this rate, they won’t last long, Ulfius laughs. Ector catches his breath, then thanks his friend for the fight.\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">骑士团</font></size></color>\n接受决斗.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n艾克托和乌尔菲斯做好了战斗准备,两人都非常兴奋能够再次交锋!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n两个朋友精疲力尽,决定分手!\n按照这个速度,他们不会持续太久,乌尔菲斯笑道.\n艾克特喘了口气,然后感谢他的朋友为这场战斗做出了贡献.\n\n
+Ask Ulfius if he has any tips to help us look good at the tournament.=询问乌尔菲斯是否有任何建议可以帮助我们在比赛中表现出色.
+Ask what he thinks of the tournament.=询问他对比赛的看法.
+Ask how he is.=问他怎么样.
+Ask him about King Lot.=向他询问有关 King Lot 的事情.
+The old knight is in good condition. But in any case, he will never stop fighting. It is out of the question! He dreams of a glorious death on the battlefield.=老骑士状况良好. 但无论如何,他都不会停止战斗. 这是不可能的! 他梦想在战场上光荣死去.
+<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Knights Group</font></size></color>\nAccept the duel.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\nEctor and Ulfius prepare for the battle, both quite excited to fight each other once again!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\nExhausted, the two friends decide to call it quits! At this rate, they won’t last long, Ulfius laughs. Ector catches his breath, then thanks his friend for the fight.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Knights Group</font></size></color>\nAsk how he is.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">Sir Ulfius</font></size></color>\nThe old knight is in good condition. But in any case, he will never stop fighting. It is out of the question! He dreams of a glorious death on the battlefield.\n\n=<line-height\=100%><color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">骑士团</font></size></color>\n接受决斗.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n艾克托和乌尔菲斯做好了战斗准备,两人都非常兴奋能够再次交锋!\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n两个朋友精疲力尽,决定分手!\n按照这个速度,他们不会持续太久,乌尔菲斯笑道.\n艾克特喘了口气,然后感谢他的朋友为这场战斗做出了贡献.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">骑士团</font></size></color>\n问他怎么样.\n\n<color\=#DBD0D8><size\=15><font\="UncialgotischEdited SDF">乌尔菲乌斯爵士</font></size></color>\n老骑士状况良好.\n但无论如何,他都不会停止战斗.\n这是不可能的!\n他梦想在战场上光荣死去.\n\n
+10-12 \= 4/5, Good, 0 Grail cards=10-12 \= 4/5,好,0 张圣杯卡
+36 / 3 + 1 \= 13=36 / 3 + 1 \= 13
+Total Honour of the group / =团体总荣誉 / 
+You have 8 grail card(s) in your =您的手中有 8 张圣杯卡 
+Group cohesion: 13\r=团体凝聚力:13\r
+7-9 \= 3/5, Acceptable, 0 Grail =7-9 \= 3/5,可接受,0 圣杯 
+Friendship modifier\r=友谊修正\r
+adding together the traits of =将以下特征加在一起 
+Vigour and Will.=活力和意志.
+This threshold is obtained by =该阈值通过以下方式获得 
+Major Wound Threshold=主要伤口阈值
+13+ \= 5/5, Excellent, 0 Grail =13+ \= 5/5,优秀,0 圣杯 
+A great spirit includes extravagance, generosity and pomp. Spending without avarice, but also generosity toward opponents and the weak.=伟大的精神包括奢侈/慷慨和排场. 花钱时不贪婪,但对对手和弱者也慷慨.
+Largesse (Autumn)=慷慨(秋季)
+A character's Cowardice =一个角色的怯懦 
+wounds opponents have =对手有伤 
+relationship between the =之间的关系 
+When the gauge is full, the =当计量表已满时, 
+Cowardice Gauge=胆怯量表
+Cowardice Points are =怯懦点是 
+Threshold is determined by Will =门槛由意志决定 
+Morale between the two sides =双方士气 
+inflicted to the other side in =给另一方造成的 
++ Strategy.\r=+ 策略.\r
+“coward.” The gauge shows the ="懦夫." 仪表显示 
+Points and Cowardice Threshold.\r=分数和怯懦阈值.\r
+character's Heart State goes to =角色的心脏状态变为 
+Morale is determined by the =士气是由 
+of a battle.\r=一场战斗.\r
+selected fighter's Cowardice =选定战士的怯懦 
+determined by the difference in =由差异决定 
+pack.\r=盒.\r
+4-6 \= 2/5, Unstable, 0 Grail =4-6 \= 2/5,不稳定,0 圣杯 
+Knights in the group + =团体中的骑士+ 
+0-3 \= 1/5, Poor, 0 Grail cards=0-3 \= 1/5,差,0 张圣杯卡
+When he hears this, Kay sneers. He does not need a lady to be brave! Ulfius starts laughing. Ector rolls his eyes, and then thanks his friend.=凯听到这话,冷笑一声. 他不需要女人来勇敢! 乌尔菲乌斯开始大笑. 艾克特翻了个白眼,然后感谢了他的朋友.

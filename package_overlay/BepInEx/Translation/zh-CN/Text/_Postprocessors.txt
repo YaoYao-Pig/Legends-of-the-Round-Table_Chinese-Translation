@@ -1,0 +1,27 @@
+﻿
+<精灵名称\=A>=<sprite name\=A>
+<精灵名称\=B>=<sprite name\=B>
+<精灵名称\=C>=<sprite name\=C>
+<精灵名称\=D>=<sprite name\=D>
+<精灵名称\=E>=<sprite name\=E>
+<精灵名称\=F>=<sprite name\=F>
+<精灵名称\=G>=<sprite name\=G>
+<精灵名称\=H>=<sprite name\=H>
+<精灵名称\=I>=<sprite name\=I>
+<精灵名称\=J>=<sprite name\=J>
+<精灵名称\=K>=<sprite name\=K>
+<精灵名称\=L>=<sprite name\=L>
+<精灵名称\=M>=<sprite name\=M>
+<精灵名称\=N>=<sprite name\=N>
+<精灵名称\=O>=<sprite name\=O>
+<精灵名称\=P>=<sprite name\=P>
+<精灵名称\=Q>=<sprite name\=Q>
+<精灵名称\=R>=<sprite name\=R>
+<精灵名称\=S>=<sprite name\=S>
+<精灵名称\=T>=<sprite name\=T>
+<精灵名称\=U>=<sprite name\=U>
+<精灵名称\=V>=<sprite name\=V>
+<精灵名称\=W>=<sprite name\=W>
+<精灵名称\=X>=<sprite name\=X>
+<精灵名称\=Y>=<sprite name\=Y>
+<精灵名称\=Z>=<sprite name\=Z>
