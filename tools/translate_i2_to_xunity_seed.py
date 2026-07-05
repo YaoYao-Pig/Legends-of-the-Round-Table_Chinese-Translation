@@ -109,6 +109,10 @@ MANUAL_OVERRIDES = {
     "Quit": "退出",
     "Report a bug": "报告错误",
     "{ Report a bug }": "{ 报告错误 }",
+    "Selected group money": "所选队伍零用钱",
+    "Argent du groupe sélectionné": "所选队伍零用钱",
+    "Heart State": "心境",
+    "État de cœur": "心境",
 }
 
 
@@ -189,8 +193,7 @@ def main() -> None:
     parser.add_argument(
         "--xunity-output",
         type=Path,
-        default=Path(__file__).resolve().parents[1]
-        / "package_overlay"
+        default=Path(__file__).resolve().parents[2]
         / "BepInEx"
         / "Translation"
         / "zh-CN"
