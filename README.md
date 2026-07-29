@@ -26,7 +26,7 @@ LotRT_Chinese_Translation_v*.zip
 4. 如果系统提示合并文件夹或覆盖文件，选择同意。
 5. 启动游戏。
 
-第一次启动可能会比平时慢一点，BepInEx 会生成一些缓存文件。之后会恢复正常。
+第一次启动可能会比平时慢一点，BepInEx 会根据本机游戏文件生成兼容程序集。补丁已经内置本游戏所用 Unity 2020.3.49 的基础程序集，这一步不需要联网；生成完成后，之后启动会恢复正常。
 
 ## 快捷键
 
@@ -68,6 +68,16 @@ docs/llm-review-workflow.md
 - 个别 UI 原本给英文留的空间很窄，中文可能会显得拥挤。
 - 游戏本身有花体首字母和特殊富文本标签，已经做了兜底处理，但如果遇到异常大字或标签露出，请截图反馈。
 
+## 启动报错
+
+如果控制台出现 `Could not load file or assembly 'UnityEngine.CoreModule'`，说明你装的是 `v0.1.3` 或更早的包，首次启动时基础程序集没有下载成功。
+
+1. 退出游戏。
+2. 下载 `v0.1.4` 或更新版本，重新解压到游戏根目录并同意覆盖。
+3. 再启动一次，首次生成可能需要几分钟。
+
+如果更新后仍然报错，可以先删除 `BepInEx\interop` 文件夹，再重新解压最新版并启动。不要删除游戏本体文件。
+
 ## 卸载
 
 如果只装了这个补丁，可以删除这些文件和文件夹：
@@ -88,6 +98,7 @@ arialuni_sdf_u2019
 Release 包会自动打入以下组件：
 
 - BepInEx 6 IL2CPP
+- Unity 2020.3.49 基础程序集
 - XUnity Auto Translator
 - XUnity Resource Redirector
 - TextMeshPro 中文 fallback 字体资源

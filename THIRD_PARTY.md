@@ -7,6 +7,7 @@ Release 包会包含这些第三方组件，用于让补丁开箱即用。
 - 项目：https://github.com/BepInEx/BepInEx
 - 用途：Unity IL2CPP 插件加载器
 - 本补丁使用：BepInEx 6.0.0-be.785，Unity IL2CPP x64 版本
+- 随包附带：BepInEx 提供的 Unity 2020.3.49 基础程序集，用于离线生成 IL2CPP 兼容程序集
 
 ## XUnity Auto Translator
 
@@ -26,4 +27,3 @@ Release 包会包含这些第三方组件，用于让补丁开箱即用。
 - 本补丁使用：`arialuni_sdf_u2019`
 
 本仓库不包含《Legends of the Round Table》游戏本体。请支持正版游戏。
-

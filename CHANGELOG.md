@@ -1,5 +1,11 @@
 # 更新记录
 
+## v0.1.4
+
+- 修复全新安装首次启动时可能因无法访问 `unity.bepinex.dev` 而缺少 `UnityEngine.CoreModule.dll` 的问题。
+- Release 包内置 Unity 2020.3.49 基础程序集，IL2CPP 首次生成不再依赖联网下载。
+- 打包流程增加关键依赖校验，缺少 BepInEx、Auto Translator、字体、翻译文件或 Unity 基础程序集时会直接终止发布。
+
 ## v0.1.3
 
 - 重写 `Group Money`、`Cowardice Gauge` 等 tooltip 的短版译文，减少中文在窄提示框里逐行硬折的问题。

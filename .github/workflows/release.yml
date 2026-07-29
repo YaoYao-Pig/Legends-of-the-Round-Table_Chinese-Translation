@@ -39,18 +39,59 @@ jobs:
 
           $bepinexZip = Join-Path $downloads 'BepInEx-Unity.IL2CPP-win-x64.zip'
           $autoTranslatorZip = Join-Path $downloads 'XUnity.AutoTranslator-BepInEx-IL2CPP.zip'
+          $unityBaseLibrariesZip = Join-Path $downloads '2020.3.49.zip'
 
           Download-File 'https://builds.bepinex.dev/projects/bepinex_be/785/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.785%2B6abdba4.zip' $bepinexZip
           Download-File 'https://github.com/bbepis/XUnity.AutoTranslator/releases/download/v5.6.1/XUnity.AutoTranslator-BepInEx-IL2CPP-5.6.1.zip' $autoTranslatorZip
+          Download-File 'https://unity.bepinex.dev/libraries/2020.3.49.zip' $unityBaseLibrariesZip
+
+          $expectedUnityBaseLibrariesSha256 = 'D9EEE0DB5802E491112402692CBFC70E0CA5BB6A107682D5292259575CD8D6EA'
+          $actualUnityBaseLibrariesSha256 = (Get-FileHash -LiteralPath $unityBaseLibrariesZip -Algorithm SHA256).Hash
+          if ($actualUnityBaseLibrariesSha256 -ne $expectedUnityBaseLibrariesSha256) {
+            throw "Unity base libraries checksum mismatch: $actualUnityBaseLibrariesSha256"
+          }
+
+          Add-Type -AssemblyName System.IO.Compression.FileSystem
+          $unityBaseArchive = [System.IO.Compression.ZipFile]::OpenRead($unityBaseLibrariesZip)
+          try {
+            $hasCoreModule = $unityBaseArchive.Entries |
+              Where-Object { $_.FullName -eq 'UnityEngine.CoreModule.dll' } |
+              Select-Object -First 1
+            if (-not $hasCoreModule) {
+              throw 'Unity base libraries archive is missing UnityEngine.CoreModule.dll'
+            }
+          }
+          finally {
+            $unityBaseArchive.Dispose()
+          }
 
           Expand-Archive -LiteralPath $bepinexZip -DestinationPath $staging -Force
           Expand-Archive -LiteralPath $autoTranslatorZip -DestinationPath $staging -Force
 
           Copy-Item -Path (Join-Path $env:GITHUB_WORKSPACE 'package_overlay\*') -Destination $staging -Recurse -Force
+          $unityLibsDirectory = Join-Path $staging 'BepInEx\unity-libs'
+          New-Item -ItemType Directory -Force -Path $unityLibsDirectory | Out-Null
+          Copy-Item -LiteralPath $unityBaseLibrariesZip -Destination (Join-Path $unityLibsDirectory '2020.3.49.zip') -Force
           Copy-Item -LiteralPath (Join-Path $env:GITHUB_WORKSPACE 'assets\arialuni_sdf_u2019') -Destination (Join-Path $staging 'arialuni_sdf_u2019') -Force
           Copy-Item -LiteralPath (Join-Path $env:GITHUB_WORKSPACE 'README.md') -Destination (Join-Path $staging 'README.md') -Force
           Copy-Item -LiteralPath (Join-Path $env:GITHUB_WORKSPACE 'CHANGELOG.md') -Destination (Join-Path $staging 'CHANGELOG.md') -Force
           Copy-Item -LiteralPath (Join-Path $env:GITHUB_WORKSPACE 'THIRD_PARTY.md') -Destination (Join-Path $staging 'THIRD_PARTY.md') -Force
+
+          $requiredFiles = @(
+            'winhttp.dll'
+            'doorstop_config.ini'
+            'BepInEx\core\BepInEx.Unity.IL2CPP.dll'
+            'BepInEx\plugins\XUnity.AutoTranslator\XUnity.AutoTranslator.Plugin.Core.dll'
+            'BepInEx\unity-libs\2020.3.49.zip'
+            'BepInEx\Translation\zh-CN\Text\_ManualFixes.txt'
+            'arialuni_sdf_u2019'
+          )
+          foreach ($relativePath in $requiredFiles) {
+            $requiredPath = Join-Path $staging $relativePath
+            if (-not (Test-Path -LiteralPath $requiredPath -PathType Leaf)) {
+              throw "Release package is missing required file: $relativePath"
+            }
+          }
 
           $zipPath = Join-Path $env:GITHUB_WORKSPACE "$packageName.zip"
           Compress-Archive -Path (Join-Path $staging '*') -DestinationPath $zipPath -Force
